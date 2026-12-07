@@ -1,6 +1,6 @@
 {
   "name": "oblique",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Claude draws an Oblique Strategies card and applies it to its own work. Supports multiple cards: one for each of several agents. Bring your own deck.",
   "author": {
     "name": "Aldo Juraidini Zorrilla"
