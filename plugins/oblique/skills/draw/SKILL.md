@@ -1,5 +1,5 @@
 ---
-description: Draw a Brian Eno / Peter Schmidt Oblique Strategies card and act on it yourself, changing your own approach to the work. The user can call it (/oblique:draw as a plugin or /oblique as a standalone skill; add a number such as 3 for multiple cards: one card for each of several subagents). You may also call it on your own, sparingly, when you are genuinely stuck on open-ended work (code, design, writing, strategy) as described in the skill.
+description: Draw a Brian Eno / Peter Schmidt Oblique Strategies card and act on it yourself, changing your own approach to the work. The user can call it (/oblique:draw as a plugin or /oblique-draw as a standalone skill; add a number such as 3 for multiple cards: one card for each of several subagents). You may also call it on your own, sparingly, when you are genuinely stuck on open-ended work (code, design, writing, strategy) as described in the skill.
 when_to_use: Use on your own only when one of these is true. The same approach has failed twice or more (the same error or failing test after two fixes, a layout that keeps breaking the same way). Successive versions keep coming back the same (a third draft that is a rephrasing of the first two). The user says the work is too safe, generic, predictable or stuck, or asks for something different, unexpected or a fresh angle. Never use it for precise or mechanical tasks, factual questions, exact specs, urgent fixes, or work in the middle of a risky operation.
 argument-hint: "[number of agents] [what to work on]"
 allowed-tools: Bash(python3 ${CLAUDE_SKILL_DIR}/scripts/draw.py *)
@@ -20,14 +20,14 @@ Arguments from the user, if any: `$ARGUMENTS`
 ## Who started this draw?
 
 - **The user**, with the slash command (`/oblique:draw` when installed as
-  a plugin, `/oblique` when installed as a standalone skill): follow the user's arguments (see
+  a plugin, `/oblique-draw` when installed as a standalone skill): follow the user's arguments (see
   "Pick the mode"). The user's call is never limited.
 - **You, on your own**: see "Drawing on your own" first, then do a single draw.
 
 ## Pick the mode (user-started draws)
 
 The examples use `/oblique:draw`; as a standalone skill the same commands are
-`/oblique`, `/oblique the homepage hero`, `/oblique 3 ...`.
+`/oblique-draw`, `/oblique-draw the homepage hero`, `/oblique-draw 3 ...`.
 
 - **No number** (`/oblique:draw`, or `/oblique:draw the homepage hero`): a
   **single draw** applied to your own current work. Any text is the focus.
@@ -156,7 +156,7 @@ A card changes your creative approach. It never changes your obligations:
 ## Settings (for the user)
 
 Set these in Claude Code's settings under `env`:
-- `OBLIQUE_AUTO=off`: Claude only draws when you call it (`/oblique:draw` or `/oblique`).
+- `OBLIQUE_AUTO=off`: Claude only draws when you call it (`/oblique:draw` or `/oblique-draw`).
 - `OBLIQUE_AUTO_LIMIT=1` (or any number): how many self-draws Claude can make
   per session. The default is 2.
 - `OBLIQUE_DECK=/path/to/deck.txt`: use a different deck.

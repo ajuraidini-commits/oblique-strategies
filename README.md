@@ -28,7 +28,8 @@ In Claude Code:
 No setup is needed: the deck comes with the plugin.
 
 **Without the plugin system:** copy `plugins/oblique/skills/draw/` to
-`~/.claude/skills/oblique/` and call it as `/oblique`.
+`~/.claude/skills/oblique-draw/` and call it as `/oblique-draw`. (The
+[ZIP on the landing page](https://aldo.design/oblique) is this folder, ready to unzip.)
 
 ## Use
 
