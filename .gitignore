@@ -1,0 +1,4 @@
+# Personal decks stay on each machine (~/.oblique/deck.txt); the bundled deck is
+# plugins/oblique/skills/draw/deck/cards.txt.
+.oblique/
+dist/

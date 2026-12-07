@@ -1,0 +1,10 @@
+{
+  "name": "oblique",
+  "version": "0.1.0",
+  "description": "Claude draws an Oblique Strategies card and applies it to its own work. Supports multiple cards: one for each of several agents. Bring your own deck.",
+  "author": {
+    "name": "Aldo Juraidini Zorrilla"
+  },
+  "license": "MIT",
+  "keywords": ["oblique-strategies", "brian-eno", "creativity", "lateral-thinking", "design", "multi-agent"]
+}

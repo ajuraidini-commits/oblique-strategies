@@ -1,0 +1,14 @@
+{
+  "name": "oblique-strategies",
+  "description": "Oblique Strategies for Claude Code: Claude draws a card and acts on it.",
+  "owner": {
+    "name": "Aldo Juraidini Zorrilla"
+  },
+  "plugins": [
+    {
+      "name": "oblique",
+      "source": "./plugins/oblique",
+      "description": "Claude draws an Oblique Strategies card and applies it to its own work. Supports multiple cards: one for each of several agents. Bring your own deck."
+    }
+  ]
+}
